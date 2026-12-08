@@ -1,0 +1,14 @@
+﻿.env
+.env.*
+!.env.example
+vendor/
+node_modules/
+target/
+bin/
+out/
+build/
+*.class
+.idea/
+.vscode/
+__pycache__/
+*.zip
